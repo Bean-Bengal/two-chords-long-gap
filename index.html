@@ -348,18 +348,18 @@ Kit.music({
   by: 'Bean',
   kind: 'a song',
   about: 'Sitting still in the café with nothing to do yet, two chords and a lot of room.',
-  notes: 'Two chords, D minor and G, going back and forth very slowly. The bell comes in once, low, then leaves room. In the middle it is only bass and piano, with a gap and one faint bell in it.',
+  notes: 'Two chords, D minor and G, going back and forth very slowly. The bell comes in once, low. In the middle it is only bass and piano, with a gap and one high flute note hanging over it. It ends on the G, unresolved.',
   bpm: 66, key: 'D', scale: 'dorian', swing: 0.2, steps: 16, lofi: true,
   cover: { drawing: 12 },
   parts: {
-    drums: { inst: 'drums', vol: 0.55, human: 0.6 },
-    bass: { inst: 'upright', vol: 0.6, human: 0.5 },
+    drums: { inst: 'drums', vol: 0.4, human: 0.6 },
+    bass: { inst: 'upright', vol: 0.4, human: 0.5 },
     keys: { inst: 'piano', chords: true, octave: 3, vol: 0.7, pan: -0.2, human: 0.6, verb: 0.5 },
     pad: { inst: 'pad', chords: true, octave: 3, vol: 0.4, pan: 0.2, verb: 0.6 },
-    top: { inst: 'piano', octave: 5, vol: 0.4, pan: 0.3, verb: 0.7, human: 0.6, repeat: false },
-    hi: { inst: 'bell', octave: 6, vol: 0.3, pan: -0.3, verb: 0.8, delay: 0.5, repeat: false },
-    bell: { inst: 'bell', octave: 3, vol: 0.7, verb: 0.8, delay: 0.4, repeat: false },
-    lead: { inst: 'flute', octave: 5, vol: 0.6, verb: 0.6, human: 0.5, repeat: false }
+    top: { inst: 'piano', octave: 5, vol: 0.8, pan: 0.3, verb: 0.7, human: 0.6, repeat: false },
+    hi: { inst: 'bell', octave: 6, vol: 0.8, pan: -0.3, verb: 0.8, delay: 0.5, repeat: false },
+    bell: { inst: 'bell', octave: 3, vol: 0.6, verb: 0.8, delay: 0.4, repeat: false },
+    lead: { inst: 'flute', octave: 5, vol: 0.7, verb: 0.6, human: 0.5, repeat: false }
   },
   sections: {
     intro: { pad: '1 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -' },
@@ -382,9 +382,13 @@ Kit.music({
     C: {
       bass: '1 . . . . . . . . . . . . . . . . . . . . . . . . 4 . . . . . . .',
       keys: '1^7 - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . .',
+      lead: '. . . . . . . . . . . . . . . . . . . . 5\' - - - - - - - - - - - -',
       hi: '. . . . . . . . . . . . . . . . . . . . . . . . . . . . 5? . . .'
     },
-    outro: { pad: '1 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -' }
+    outro: {
+      pad: '1 - - - - - - - - - - - - - - - 4 - - - - - - - - - - - - - - -',
+      top: '. . . . . . . . . . . . . . . . . . . . 5 . . . . . . . . . . .'
+    }
   },
   song: ['intro', 'A', 'B', 'C', 'A', 'outro']
 });
